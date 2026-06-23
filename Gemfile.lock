@@ -1,11 +1,13 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    bigdecimal (2.0.0)
+    bigdecimal (4.1.2)
     csv (3.1.7)
     lemmatizer (0.2.2)
-    oj (3.10.12)
-      bigdecimal (>= 1.0, < 3)
+    oj (3.17.3)
+      bigdecimal (>= 3.0)
+      ostruct (>= 0.2)
+    ostruct (0.6.3)
     reflekt (0.7.0)
       rowdb
     rowdb (0.5.1)
